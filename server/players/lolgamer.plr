@@ -1,0 +1,420 @@
+{
+    "skill_data": {
+        "Learn how to swim": {
+            "level": 1,
+            "unlocked": true,
+            "active": false,
+            "skill_points": 36
+        },
+        "Learn how to climb": {
+            "level": 1,
+            "unlocked": true,
+            "active": false,
+            "skill_points": 39
+        },
+        "Eyes training": {
+            "level": 1,
+            "unlocked": true,
+            "active": false,
+            "skill_points": 17
+        },
+        "landing knowledge": {
+            "level": 1,
+            "unlocked": true,
+            "active": false,
+            "skill_points": 35
+        },
+        "machete swing": {
+            "level": 1,
+            "unlocked": true,
+            "active": false,
+            "skill_points": 30
+        },
+        "knife throw": {
+            "level": 1,
+            "unlocked": true,
+            "active": false,
+            "skill_points": 33
+        },
+        "jump endurance": {
+            "level": 1,
+            "unlocked": true,
+            "active": false,
+            "skill_points": 48
+        },
+        "sprint": {
+            "level": 1,
+            "unlocked": true,
+            "active": false,
+            "skill_points": 52
+        },
+        "DMR precision": {
+            "level": 1,
+            "unlocked": true,
+            "active": false,
+            "skill_points": 42
+        },
+        "steady aim": {
+            "level": 1,
+            "unlocked": true,
+            "active": false,
+            "skill_points": 33
+        },
+        "recoil mastery": {
+            "level": 1,
+            "unlocked": true,
+            "active": false,
+            "skill_points": 40
+        },
+        "sniper mastery": {
+            "level": 1,
+            "unlocked": true,
+            "active": false,
+            "skill_points": 42
+        },
+        "extended pistol clip": {
+            "level": 1,
+            "unlocked": true,
+            "active": false,
+            "skill_points": 38
+        },
+        "beeing a docter": {
+            "level": 1,
+            "unlocked": true,
+            "active": false,
+            "skill_points": 49
+        },
+        "holster augmentation": {
+            "level": 1,
+            "unlocked": true,
+            "active": false,
+            "skill_points": 36
+        },
+        "sharpshooter mastery": {
+            "level": 1,
+            "unlocked": true,
+            "active": false,
+            "skill_points": 44
+        },
+        "careful aiming": {
+            "level": 1,
+            "unlocked": true,
+            "active": false,
+            "skill_points": 31
+        },
+        "grenade knowledge": {
+            "level": 1,
+            "unlocked": true,
+            "active": false,
+            "skill_points": 33
+        },
+        "rapid fire": {
+            "level": 1,
+            "unlocked": true,
+            "active": false,
+            "skill_points": 32
+        },
+        "SMG experience": {
+            "level": 1,
+            "unlocked": true,
+            "active": false,
+            "skill_points": 36
+        },
+        "infrared scanner interference": {
+            "level": 1,
+            "unlocked": true,
+            "active": false,
+            "skill_points": 34
+        }
+    },
+    "data": {
+        "statistics": {
+            "shots fired": 13,
+            "objects examined": 5,
+            "shots hit": 2,
+            "longest shot hit": 3,
+            "kills": 1,
+            "kd": 0,
+            "accuracy": "15.4%"
+        },
+        "flash_grenade_inpect": false,
+        "ip_address": "127.0.0.1",
+        "warnings": [],
+        "dmr_shoot": false,
+        "dmr_streak": 0,
+        "smg_streak": 0,
+        "last_matched_players": [],
+        "ranked_points": 5000,
+        "mail": "",
+        "silencer_list": [],
+        "death_messages": "everyone",
+        "careful_aiming": false,
+        "documentation_path": "documentation",
+        "logs_path": "logs",
+        "current_locker_upgrade": "",
+        "calculation_locker": -1,
+        "store_item": "",
+        "take_item": "",
+        "store-item": "",
+        "fall_distance": 0,
+        "machete_swing_got": [],
+        "machete_swing": false,
+        "knife_throw": false,
+        "edit_skills": [
+            "infrared scanner interference",
+            "SMG experience",
+            "grenade knowledge",
+            "careful aiming",
+            "holster augmentation",
+            "beeing a docter",
+            "recoil mastery",
+            "sprint",
+            "jump endurance",
+            "landing knowledge",
+            "Eyes training",
+            "Learn how to climb",
+            "Learn how to swim"
+        ],
+        "comp_id": "761D8E35-E715-11EE-AA29-5DBA2457107C",
+        "playtime": 23433504,
+        "survivetime": 5289371,
+        "kills": 1,
+        "mutetime": 23433504,
+        "org_mutetime": 0,
+        "language": "English",
+        "last_killed": "orion",
+        "level": 50,
+        "xp": 498000,
+        "needed_xp": 76000,
+        "mutelist": [],
+        "selected_player": "lolgamer",
+        "input": "",
+        "scanner_mode": 0,
+        "shooting": 0,
+        "weapons": [
+            "knife",
+            "colt_m1911",
+            "barrett_M107A1",
+            "machete",
+            "machete",
+            "machete"
+        ],
+        "password": "2e6e921a9bcbd958805f7630eec7a6a8b730053e4dfbf66bbf83456216334a2e",
+        "chests": {
+            "bronze": 2499,
+            "silver": 2500,
+            "golden": 2500,
+            "platinum": 2500,
+            "diamond": 2499
+        },
+        "event_points": 1925,
+        "builder": 1,
+        "moderator": 1,
+        "admin": 1,
+        "holster": "",
+        "last_pm": "",
+        "death": false,
+        "name": "lolgamer",
+        "last_hit": "lolgamer's grenade",
+        "last_hit_dir": 0,
+        "last_weapon": "grenade",
+        "weapon": "knife",
+        "health": 200.0,
+        "max_health": 1000,
+        "x": 241.56162885321092,
+        "y": 180.89879404629914,
+        "z": 0.0,
+        "facing": 0,
+        "updown": 0,
+        "invpos": -1,
+        "chosen_map": "main",
+        "map": "main"
+    },
+    "quests": {
+        "chapter 1 intro": 1,
+        "chapter 1 part 1": 0,
+        "chapter 1 part 2": -1,
+        "chapter 1 part 3": -1,
+        "chapter 2 part 1": -1,
+        "chapter 2 part 2": -1,
+        "chapter 2 part 3": -1,
+        "chapter 2 part 4": -1,
+        "chapter 3 part 1": -1,
+        "chapter 3 part 2": -1,
+        "chapter 3 part 3": -1,
+        "chapter 3 part 4": -1,
+        "chapter 4 part 1": -1,
+        "chapter 4 part 2": -1,
+        "chapter 5 part 1": -1,
+        "chapter 5 part 2": -1,
+        "chapter 6 part 1": -1,
+        "chapter 6 part 2": -1,
+        "chapter 6 part 3": -1,
+        "chapter 6 part 4": -1,
+        "chapter 6 part 5": -1,
+        "chapter 6 part 6": -1
+    },
+    "armor": {
+        "helmet": {
+            "wearing": true,
+            "health": 1000
+        },
+        "bulletproof_vest": {
+            "wearing": true,
+            "health": 1500
+        }
+    },
+    "skill_timers": {
+        "Learn how to swim": 23433506,
+        "Learn how to climb": 23433506,
+        "Eyes training": 23433506,
+        "landing knowledge": 23433506,
+        "machete swing": 23458506,
+        "knife throw": 23443506,
+        "jump endurance": 23433506,
+        "sprint": 23493506,
+        "DMR precision": 23433506,
+        "steady aim": 23433506,
+        "recoil mastery": 23433506,
+        "sniper mastery": 23433506,
+        "extended pistol clip": 23433506,
+        "beeing a docter": 23433506,
+        "holster augmentation": 23433506,
+        "sharpshooter mastery": 23433506,
+        "careful aiming": 23493506,
+        "grenade knowledge": 23438506,
+        "rapid fire": 23493506,
+        "SMG experience": 23433506,
+        "infrared scanner interference": 23553506
+    },
+    "inventory": {
+        "45ACP_ammo": 22,
+        "12_gauge_ammo": 10,
+        "9mm_ammo": 30,
+        "tool_box": 1,
+        ".44_magnum_ammo": 15,
+        "rubber_piece": 2,
+        "metal_piece": 2,
+        "bandage": 1,
+        "Painkiller_injection": 1,
+        "RCE_controller": 1
+    },
+    "using_potions": {},
+    "account_inventory": {},
+    "weapons": {
+        "0": {
+            "modifications": [],
+            "loaded_ammo": [
+                0
+            ],
+            "jammed": [
+                false
+            ],
+            "degradation": [
+                0
+            ],
+            "silenced": [
+                false
+            ],
+            "scope": [
+                false
+            ],
+            "name": "knife"
+        },
+        "1": {
+            "modifications": [],
+            "loaded_ammo": [
+                8
+            ],
+            "jammed": [
+                true
+            ],
+            "degradation": [
+                20
+            ],
+            "silenced": [
+                false
+            ],
+            "scope": [
+                false
+            ],
+            "name": "colt_m1911"
+        },
+        "2": {
+            "modifications": [],
+            "loaded_ammo": [
+                0
+            ],
+            "jammed": [
+                false
+            ],
+            "degradation": [
+                0
+            ],
+            "silenced": [
+                false
+            ],
+            "scope": [
+                false
+            ],
+            "name": "barrett_M107A1"
+        },
+        "3": {
+            "modifications": [],
+            "loaded_ammo": [
+                0
+            ],
+            "jammed": [
+                false
+            ],
+            "degradation": [
+                0
+            ],
+            "silenced": [
+                false
+            ],
+            "scope": [
+                false
+            ],
+            "name": "machete"
+        },
+        "4": {
+            "modifications": [],
+            "loaded_ammo": [
+                0
+            ],
+            "jammed": [
+                false
+            ],
+            "degradation": [
+                0
+            ],
+            "silenced": [
+                false
+            ],
+            "scope": [
+                false
+            ],
+            "name": "machete"
+        },
+        "5": {
+            "modifications": [],
+            "loaded_ammo": [
+                0
+            ],
+            "jammed": [
+                false
+            ],
+            "degradation": [
+                0
+            ],
+            "silenced": [
+                false
+            ],
+            "scope": [
+                false
+            ],
+            "name": "machete"
+        }
+    }
+}
